@@ -1,4 +1,5 @@
-[[Application schema|Train schema]]
+#Schemas
+[[Application schema|Application schema]]
 
 #Parser start
 curl -H "Content-Type: application/json" -X POST -d '\<json\>' http://localhost:5000/api/start
