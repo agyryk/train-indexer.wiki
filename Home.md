@@ -1,5 +1,6 @@
-#Schemas
-[[Application schema|Application schema]]
+#Pages
+1. [[Application schema|Application schema]]
+2. [[Parser to Indexer communication]]
 
 #Parser start
 curl -H "Content-Type: application/json" -X POST -d '\<json\>' http://localhost:5000/api/start
