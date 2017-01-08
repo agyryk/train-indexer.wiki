@@ -3,9 +3,12 @@ Two numbers separated by comma(?) separator. The numbers are count of bytes in f
 
 Custom TCP message:
 
-    3,4:ssswwww
+    lenght[,lenght,lenght]:doc_id[(tag_name)(value)]
 
-Parsed as 2 fiesds with 3 and 4 characters(?) accordingly:
+    5,5,3:76frdColorred
 
-    sss
-    wwww
+Parsed as 3 fiesds with 5, 5 and 3 characters(?) accordingly:
+
+    doc_id: 76frd
+    tag_name: Color
+    Value: red
